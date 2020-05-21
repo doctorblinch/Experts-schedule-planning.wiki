@@ -1,4 +1,4 @@
-Ми будемо використовувати операційну систему Linux для встановлення системи. В першу чергу треба перейти на github застосунку: 
+Для встановлення системи ми будемо використовувати операційну систему Linux. В першу чергу треба перейти на github застосунку: 
 
 https://github.com/doctorblinch/Experts-schedule-planning
 
@@ -30,3 +30,9 @@ https://github.com/doctorblinch/Experts-schedule-planning
 - $ pip install -r requirements.txt
 ```
 Вітаю, це все! Система готова для викорастання.
+
+Для запуску, активуйте віртуальне оточення (якщо ви його створювали) і у консоль введіть
+
+```diff
+- $ streamlit run visual.py
+```
